@@ -7,9 +7,9 @@ PAS Project Based · Pemrograman Terstruktur · Kelas X RPL
 
 | | |
 |---|---|
-| Nama | _(isi nama kamu)_ |
-| Kelas / Absen | _(isi)_ |
-| Repo | _(isi link repo)_ |
+| Nama | _alfie fauzan_ |
+| Kelas | _X RPL_ |
+| Repo | _https://github.com/egancreated/pengaduan-hak-pekerja.git_ |
 
 ## 01. Masalah dan poin SDG
 
