@@ -109,4 +109,5 @@ _(isi link Google Drive / YouTube)_
 
 ## Catatan bantuan AI
 
-_(Wajib diisi dengan jujur sesuai aturan PAS.)_ Contoh: "Kerangka kode dan README awal dibuat dengan bantuan AI (Claude). Saya membaca, menjalankan, menguji, dan mengubah bagian ... sendiri."
+_membantu dari mengisi readme sampai beberapa kode di logika dan db_manager
+_ 
