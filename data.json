@@ -1,0 +1,29 @@
+[
+  {
+    "pelapor": "Anonim",
+    "tempat_kerja": "Toko Sinar Jaya",
+    "jenis": "Upah di bawah UMP",
+    "kronologi": "Kerja 6 hari seminggu, digaji 1,2 juta per bulan",
+    "status": "Selesai",
+    "tindak_lanjut": "Mediasi, upah disesuaikan mulai bulan depan",
+    "waktu_lapor": "2026-12-01 09:15"
+  },
+  {
+    "pelapor": "Rina",
+    "tempat_kerja": "CV Maju Konveksi",
+    "jenis": "Lembur tidak dibayar",
+    "kronologi": "Lembur sampai jam 10 malam selama 2 minggu tanpa upah lembur",
+    "status": "Proses",
+    "tindak_lanjut": "Diteruskan ke pengawas ketenagakerjaan",
+    "waktu_lapor": "2026-12-03 13:40"
+  },
+  {
+    "pelapor": "Anonim",
+    "tempat_kerja": "Bengkel Las Abadi",
+    "jenis": "K3 / kecelakaan kerja",
+    "kronologi": "Pekerja las tidak diberi kacamata dan sarung tangan",
+    "status": "Antri",
+    "tindak_lanjut": "-",
+    "waktu_lapor": "2026-12-04 10:05"
+  }
+]
