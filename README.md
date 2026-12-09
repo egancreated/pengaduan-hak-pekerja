@@ -105,7 +105,7 @@ Semua skenario sudah dijalankan dan hasilnya sesuai.
 
 ## 07. Link video presentasi
 
-_(isi link Google Drive / YouTube)_
+_([isi link Google Drive / YouTube)](https://youtu.be/-I8bgV0Xmlc)_
 
 ## Catatan bantuan AI
 
